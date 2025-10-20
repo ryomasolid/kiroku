@@ -2,13 +2,13 @@ import { NavigationContainer } from "@react-navigation/native";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import { StatusBar } from "expo-status-bar";
 import React from "react";
-import mobileAds from "react-native-google-mobile-ads";
+// import mobileAds from "react-native-google-mobile-ads";
 import GameScreen from "./src/screens/GameScreen";
 import MainHomeScreen from "./src/screens/MainHomeScreen"; // 新しいホーム
 import { RootStackParamList } from "./src/types";
 
 // SDKの初期化
-mobileAds().initialize();
+// mobileAds().initialize();
 
 const Stack = createNativeStackNavigator<RootStackParamList>();
 
