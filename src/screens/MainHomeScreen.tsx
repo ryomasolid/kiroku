@@ -9,20 +9,20 @@ import {
   TouchableOpacity,
   View,
 } from "react-native";
-import {
-  BannerAd,
-  BannerAdSize,
-  TestIds,
-} from "react-native-google-mobile-ads";
+// import {
+//   BannerAd,
+//   BannerAdSize,
+//   TestIds,
+// } from "react-native-google-mobile-ads";
 import { imageAssets } from "../assets"; // アセットをインポート
 import { storyManifests } from "../stories"; // 作品一覧をインポート
 import { MainHomeScreenProps, StoryManifest } from "../types";
 
-const bannerUnitId = __DEV__
-  ? TestIds.BANNER
-  : Platform.OS === "ios"
-  ? "YOUR_IOS_BANNER_ID"
-  : "YOUR_ANDROID_BANNER_ID";
+// const bannerUnitId = __DEV__
+//   ? TestIds.BANNER
+//   : Platform.OS === "ios"
+//   ? "YOUR_IOS_BANNER_ID"
+//   : "YOUR_ANDROID_BANNER_ID";
 
 export default function MainHomeScreen({ navigation }: MainHomeScreenProps) {
   const handlePlay = (storyId: string) => {
@@ -34,7 +34,7 @@ export default function MainHomeScreen({ navigation }: MainHomeScreenProps) {
       source={imageAssets.common.main_home_bg} // 共通の背景
       style={styles.container}
     >
-      <Text style={styles.mainTitle}>残響ノベルズ</Text>
+      <Text style={styles.mainTitle}>忌録 (きろく)</Text>
 
       <ScrollView style={styles.scrollContainer}>
         {storyManifests.map((story: StoryManifest) => (
@@ -57,10 +57,10 @@ export default function MainHomeScreen({ navigation }: MainHomeScreenProps) {
 
       {/* バナー広告 */}
       <View style={styles.bannerContainer}>
-        <BannerAd
+        {/* <BannerAd
           unitId={bannerUnitId}
           size={BannerAdSize.ANCHORED_ADAPTIVE_BANNER}
-        />
+        /> */}
       </View>
     </ImageBackground>
   );
